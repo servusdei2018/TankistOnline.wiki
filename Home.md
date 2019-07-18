@@ -1,4 +1,4 @@
-# Welcome to the TankistOnline wiki!
+# Welcome to the TankistOnline wiki! ![TankistOnline Logo](https://github.com/servusDei2018/TankistOnline/blob/master/gfx/32x32.png?raw=true)
 
 ## What is TankistOnline?
 
