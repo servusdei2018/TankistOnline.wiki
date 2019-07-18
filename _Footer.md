@@ -1,1 +1,1 @@
-![TankistOnline Logo](https://github.com/servusDei2018/TankistOnline/blob/master/gfx/32x32.png?raw=true) ## **TankistOnline**. Free, Forever.
+![TankistOnline Logo](https://github.com/servusDei2018/TankistOnline/blob/master/gfx/16x16.png?raw=true) **TankistOnline**. Free, Forever. ![TankistOnline Logo](https://github.com/servusDei2018/TankistOnline/blob/master/gfx/16x16.png?raw=true)
